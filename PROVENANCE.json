@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-minimax",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261122",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261129",
   "source": {
-    "commit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
-    "baseCommit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
     "workingTree": false,
-    "inputsSHA256": "5b64cfae284ecf9a081f1c08d5b5dff83915b3c57b62669a3408e51a52961cb5"
+    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
   },
   "dependencies": [
     {
@@ -21,22 +21,22 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261122",
-      "notes": "Align the provider request identity with @ai-sdk/minimax 3.0.84 after comparing source, declarations and matching-release tests against 3.0.82. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request-header update."
+      "id": "weekly-upstream-20261129",
+      "notes": "Align MiniMax request headers with @ai-sdk/minimax 3.0.88. The upstream per-model table keeps the language and video request policies already covered by Swift, including support for custom IDs. The owning MiniMax suite passed 70 offline tests. Reviewed npm @ai-sdk/minimax 3.0.84 to 3.0.88. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
+      "compatibility": "Source-compatible user-agent refresh. Existing MiniMax language, image and video model IDs, aliases and request policies retain their behavior."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-minimax",
   "upstream": [
     {
       "name": "@ai-sdk/minimax",
-      "reviewedVersion": "3.0.84",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.miniMax`, `MiniMaxProvider`, `AnthropicLanguageModel`, `MiniMaxVideoModel`, `MiniMaxProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-11-01 delta: Docs/Archive/WeeklyUpstreamAudit20261101.json; 2026-11-08 delta: Docs/Archive/WeeklyUpstreamAudit20261108.json; 2026-11-14 delta: Docs/Archive/WeeklyUpstreamAudit20261114.json; 2026-11-15 delta: Docs/Archive/WeeklyUpstreamAudit20261115.json; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
+      "evidence": "`AIProviders.miniMax`, `MiniMaxProvider`, `AnthropicLanguageModel`, `MiniMaxVideoModel`, `MiniMaxProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-EgAaE2FEHcIBWHmlYX3DdosS+srSDSSQzIlG0FYHayHc9gaGs04GFYLC8rbQo262ZPS4iEJXfQFiP/cwAqTezQ==",
-      "sourceRef": "npm:@ai-sdk/minimax@3.0.84",
-      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "archiveIntegrity": "sha512-HWshWhYmq5ni84VFQ768t4ql6N8D1tCHy5VcKSMGjVyolECZyNzdfdrIY0psVXi/L3fbRFioP/9Ae4ZgVi+D2g==",
+      "sourceRef": "npm:@ai-sdk/minimax@3.0.88",
+      "testRef": "71aa4dd03a840c9a98bc7426402a96fb9fe147c2",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -44,7 +44,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
+      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -79,7 +79,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Sources/SwiftAIMiniMax/MiniMaxProvider.swift",
-      "sha256": "faec1caecc6691a4ac3e4786c7785ba25d6aa91703066812e524816833332c15"
+      "sha256": "e25f3c618b0e2fb901944af312b1f4f5dce8d3988ee9131a0c995650c9e970bc"
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Sources/SwiftAIMiniMax/MiniMaxVideoModel.swift",
@@ -95,7 +95,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Tests/SwiftAIMiniMaxTests/MiniMaxProviderTests.swift",
-      "sha256": "bd128a44dd2e17014283d8d2ad3bbb0fbb613f3769f563952d0200d3edbbca80"
+      "sha256": "5ce2c9057e3796390924d13fdf613c59ce8a5ccee7d77780dba7662fd796e0a6"
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Tests/SwiftAIMiniMaxTests/MiniMaxVideoWarningParityTests.swift",
