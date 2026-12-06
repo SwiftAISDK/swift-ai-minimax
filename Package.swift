@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "SwiftAIMiniMax", targets: ["SwiftAIMiniMax"])
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.2.0"),
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.9.0"),
         .package(url: "https://github.com/SwiftAISDK/swift-ai-anthropic.git", from: "1.3.0")
     ],
     targets: [

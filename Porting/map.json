@@ -22,7 +22,8 @@
       "Sources/SwiftAIMiniMax/MiniMaxHTTPConfiguration.swift",
       "Sources/SwiftAIMiniMax/MiniMaxImageModel.swift",
       "Sources/SwiftAIMiniMax/MiniMaxProvider.swift",
-      "Sources/SwiftAIMiniMax/MiniMaxVideoModel.swift"
+      "Sources/SwiftAIMiniMax/MiniMaxVideoModel.swift",
+      "Sources/SwiftAIMiniMax/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIMiniMaxTests/FixtureDownloadTransport.swift",
