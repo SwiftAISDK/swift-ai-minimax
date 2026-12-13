@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-minimax",
-  "version": "1.5.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.5.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -21,22 +21,22 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/minimax 3.0.92.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/minimax request identity to 3.0.97.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-minimax",
   "upstream": [
     {
       "name": "@ai-sdk/minimax",
-      "reviewedVersion": "3.0.92",
+      "reviewedVersion": "3.0.97",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.miniMax`, `MiniMaxProvider`, `AnthropicLanguageModel`, `MiniMaxVideoModel`, `MiniMaxProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.miniMax`, `MiniMaxProvider`, `AnthropicLanguageModel`, `MiniMaxVideoModel`, `MiniMaxProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-EuvMRkYeHsEK710Nyh3g9gWT8KrReKJPelbDDReY79lKNXdu+3Q6E780/XseOkZ9hLbwnXqFDS0cG6UYnFVyIg==",
-      "sourceRef": "npm:@ai-sdk/minimax@3.0.92",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-8XnykvI3xDKlw3a4WaYfNaeIrbhvDaIHV6fnPQ4s1w109mQChhvmfrRR+yZwXP/0f60qzWjx2DacW4Va5+KI1w==",
+      "sourceRef": "npm:@ai-sdk/minimax@3.0.97",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -44,7 +44,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/minimax request identity to 3.0.97."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -79,7 +79,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Sources/SwiftAIMiniMax/MiniMaxProvider.swift",
-      "sha256": "3c0997c6f3e4dfb123ce4d0ed5ee9d2c2ae3e5890ac940f5f5da83c5d06b1397"
+      "sha256": "75420df4b574aa6398a2ca9b5211b0757919edd72b333f5e7eb5aa5a66748cfb"
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Sources/SwiftAIMiniMax/MiniMaxVideoModel.swift",
@@ -87,7 +87,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Sources/SwiftAIMiniMax/PublishedModelCapabilities.swift",
-      "sha256": "adce0b5739e827057975ff060732ad1eb20521bdd211f8833c4a8ba128554280"
+      "sha256": "6cb8616057a613fdd3e727b2b59feac75c388bdcf46200f6a87fbbf63c60e721"
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Tests/SwiftAIMiniMaxTests/FixtureDownloadTransport.swift",
@@ -99,7 +99,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Tests/SwiftAIMiniMaxTests/MiniMaxProviderTests.swift",
-      "sha256": "3ee9316de381d7ca765ce4fd5d200b6758cc741f9f1110cc2318913963ee1ee3"
+      "sha256": "562f6ed29defde7d03bea9ed2e0cee7cde90e7a349acb0fabf3e98918c4702e7"
     },
     {
       "canonicalPath": "Packages/swift-ai-minimax/Tests/SwiftAIMiniMaxTests/MiniMaxVideoWarningParityTests.swift",
