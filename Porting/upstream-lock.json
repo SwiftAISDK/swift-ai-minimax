@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/minimax",
-      "reviewedVersion": "3.0.97",
+      "reviewedVersion": "3.0.105",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.miniMax`, `MiniMaxProvider`, `AnthropicLanguageModel`, `MiniMaxVideoModel`, `MiniMaxProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-minimax/Porting/map.json and the package test suite. Matching-release comparison for 3.0.97 to 3.0.105.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-8XnykvI3xDKlw3a4WaYfNaeIrbhvDaIHV6fnPQ4s1w109mQChhvmfrRR+yZwXP/0f60qzWjx2DacW4Va5+KI1w==",
-      "sourceRef": "npm:@ai-sdk/minimax@3.0.97",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-cvzQuzti9/3tjqzE8QwaoJFEHsV6XlzdbMOEi5/4+f/cGQb+fbt9zh3Hf9N41Sf7cisuJRwZdSLU0yLbkNrW6w==",
+      "sourceRef": "npm:@ai-sdk/minimax@3.0.105",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -17,7 +17,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/minimax request identity to 3.0.97."
+      "contractReview": "Refresh the provider identity and retain native options for chat, image and video."
     }
   ]
 }
